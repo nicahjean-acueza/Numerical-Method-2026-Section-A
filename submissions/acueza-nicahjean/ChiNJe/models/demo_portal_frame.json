@@ -1,0 +1,127 @@
+{
+  "name": "B3 Portal Frame Demo",
+  "nodes": [
+    {
+      "node_id": 1,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "geometry_status": "CONCEPTUAL_INTERPOLATION"
+    },
+    {
+      "node_id": 2,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 4.0,
+      "geometry_status": "CONCEPTUAL_INTERPOLATION"
+    },
+    {
+      "node_id": 3,
+      "x": 6.0,
+      "y": 0.0,
+      "z": 4.0,
+      "geometry_status": "CONCEPTUAL_INTERPOLATION"
+    },
+    {
+      "node_id": 4,
+      "x": 6.0,
+      "y": 0.0,
+      "z": 0.0,
+      "geometry_status": "CONCEPTUAL_INTERPOLATION"
+    }
+  ],
+  "members": [
+    {
+      "member_id": 1,
+      "start_node": 1,
+      "end_node": 2,
+      "group": "B3_FRAME",
+      "section_id": "B3_SECTION",
+      "material_id": "B3_MATERIAL"
+    },
+    {
+      "member_id": 2,
+      "start_node": 2,
+      "end_node": 3,
+      "group": "B3_FRAME",
+      "section_id": "B3_SECTION",
+      "material_id": "B3_MATERIAL"
+    },
+    {
+      "member_id": 3,
+      "start_node": 4,
+      "end_node": 3,
+      "group": "B3_FRAME",
+      "section_id": "B3_SECTION",
+      "material_id": "B3_MATERIAL"
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "B3_SECTION",
+      "description": "B3 benchmark section",
+      "outside_diameter": null,
+      "wall_thickness": null,
+      "area": 0.05,
+      "moment_of_inertia": null,
+      "torsional_constant": 0.0001,
+      "notes": "",
+      "moment_of_inertia_y": 8e-05,
+      "moment_of_inertia_z": 8e-05
+    }
+  ],
+  "materials": [
+    {
+      "material_id": "B3_MATERIAL",
+      "description": "B3 benchmark material",
+      "elastic_modulus": 200000000000.0,
+      "poissons_ratio": 0.3,
+      "density": 7850.0,
+      "yield_strength": null,
+      "notes": ""
+    }
+  ],
+  "supports": [
+    {
+      "node_id": 1,
+      "restraint": "FIXED",
+      "status": "B3_LEFT_BASE"
+    },
+    {
+      "node_id": 4,
+      "restraint": "FIXED",
+      "status": "B3_RIGHT_BASE"
+    }
+  ],
+  "metadata": {
+    "classification": "CONTROLLED_FRAME_BENCHMARK",
+    "analysis_readiness": "READY_FOR_LINEAR_STATIC",
+    "analysis_config": {
+      "section_area_source": "ASSIGNED_SECTIONS",
+      "gravity": 9.815,
+      "member_types": {
+        "1": "frame3d",
+        "2": "frame3d",
+        "3": "frame3d"
+      },
+      "fixed_dofs": {
+        "1": [
+          "ux",
+          "uy",
+          "uz",
+          "rx",
+          "ry",
+          "rz"
+        ],
+        "4": [
+          "ux",
+          "uy",
+          "uz",
+          "rx",
+          "ry",
+          "rz"
+        ]
+      }
+    }
+  }
+}

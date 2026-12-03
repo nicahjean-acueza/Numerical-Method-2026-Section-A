@@ -1,0 +1,25 @@
+{
+  "name": "Tokyo Tower",
+  "nodes": 505,
+  "members": 1941,
+  "components": 1,
+  "isolated_nodes": 0,
+  "duplicate_pairs": 0,
+  "zero_length_members": 0,
+  "support_locations": 16,
+  "finite_coordinates": true,
+  "bounds_m": [
+    [
+      -40.0,
+      -40.0,
+      0.0
+    ],
+    [
+      40.0,
+      40.0,
+      333.0
+    ]
+  ],
+  "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+  "status": "PASS"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Tokyo Tower",
+  "changes": "Photo revision: substantial lower face X-bracing and horizontal tiers, boxed main observatory, separate stepped antenna mast, and approximate orange/white height bands.",
+  "reference_facts": {
+    "height_m": 333,
+    "main_deck_m": 150,
+    "top_deck_m": 250
+  },
+  "source_urls": [
+    "https://en.tokyotower.co.jp/plan/towerpedia/",
+    "https://en.tokyotower.co.jp/maindeck/"
+  ],
+  "assumptions": "Leg and shaft widths between reference levels, decorative arches, platform thicknesses and bracing are visually inferred; no individual riveted member survey. Platform frames represent outlines.",
+  "units": "m",
+  "coordinates": "Bridges: X along bridge, Y transverse. Millau deck Z=0; other bridge Z is an approximate water-level datum. Towers: Z above ground.",
+  "classification": "Landmark-specific conceptual geometry, NOT AS-BUILT / NOT ANALYSIS READY",
+  "visual_context": "Separate architectural outlines, excluded from FEM CSV incidence; optional VISUAL_ONLY DXF layer.",
+  "photo_reference": {
+    "structure": "tokyo_tower",
+    "local_file": "tokyo_tower.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:TaroTokyo20110213-TokyoTower-01min.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/TaroTokyo20110213-TokyoTower-01min.jpg",
+    "credit": "Wikimedia Commons; consult file page for author/license",
+    "observed_features": "Broadly cross-braced lower tower; orange/white bands, boxed main deck and a narrow cylindrical stepped antenna above the top deck.",
+    "image_size": [
+      600,
+      1207
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  "photo_accuracy": "Qualitative visual interpretation. No camera calibration, bundle adjustment, surveyed control points or pixel-fitting error estimate."
+}
